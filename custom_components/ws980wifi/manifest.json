@@ -1,11 +1,14 @@
 {
   "domain": "ws980wifi",
   "name": "ELV WS980WiFi",
-  "codeowners": [],
+  "codeowners": [
+    "@guntergenge-dev"
+  ],
   "config_flow": true,
-  "documentation": "https://github.com/eXtgmA/ws980wifi",
+  "documentation": "https://github.com/guntergenge-dev/ha-ws980wifi",
   "integration_type": "device",
   "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/guntergenge-dev/ha-ws980wifi/issues",
   "requirements": [],
   "version": "1.0.0"
 }
