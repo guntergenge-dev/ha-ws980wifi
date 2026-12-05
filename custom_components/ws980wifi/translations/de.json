@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WS980WiFi",
+        "data": {
+          "host": "IP-Adresse",
+          "port": "Port"
+        },
+        "description": "Adresse der Wetterstation im lokalen Netz."
+      },
+      "reconfigure": {
+        "title": "WS980WiFi",
+        "data": {
+          "host": "IP-Adresse",
+          "port": "Port"
+        },
+        "description": "Neue Adresse der Wetterstation."
+      }
+    },
+    "error": {
+      "cannot_connect": "Keine gültige Antwort von der Station. Adresse und Port prüfen."
+    },
+    "abort": {
+      "already_configured": "Diese Station ist bereits eingerichtet.",
+      "reconfigure_successful": "Die Adresse wurde geändert."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "inside_temperature": {
+        "name": "Innentemperatur"
+      },
+      "outside_temperature": {
+        "name": "Außentemperatur"
+      },
+      "dew_point": {
+        "name": "Taupunkt"
+      },
+      "wind_chill": {
+        "name": "Windchill"
+      },
+      "heat_index": {
+        "name": "Hitzeindex"
+      },
+      "inside_humidity": {
+        "name": "Luftfeuchte innen"
+      },
+      "outside_humidity": {
+        "name": "Luftfeuchte außen"
+      },
+      "pressure_absolute": {
+        "name": "Luftdruck absolut"
+      },
+      "pressure_relative": {
+        "name": "Luftdruck relativ"
+      },
+      "wind_direction": {
+        "name": "Windrichtung"
+      },
+      "wind_speed": {
+        "name": "Windgeschwindigkeit"
+      },
+      "wind_gust": {
+        "name": "Windböe"
+      },
+      "rain_rate": {
+        "name": "Regenrate"
+      },
+      "rain_day": {
+        "name": "Regen heute"
+      },
+      "rain_week": {
+        "name": "Regen Woche"
+      },
+      "rain_month": {
+        "name": "Regen Monat"
+      },
+      "rain_year": {
+        "name": "Regen Jahr"
+      },
+      "rain_total": {
+        "name": "Regen gesamt"
+      },
+      "light": {
+        "name": "Helligkeit"
+      },
+      "uv_radiation": {
+        "name": "UV-Strahlung"
+      },
+      "uv_index": {
+        "name": "UV-Index"
+      }
+    }
+  }
+}

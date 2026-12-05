@@ -1,0 +1,96 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "WS980WiFi",
+        "data": {
+          "host": "IP address",
+          "port": "Port"
+        },
+        "description": "Address of the weather station on your local network."
+      },
+      "reconfigure": {
+        "title": "WS980WiFi",
+        "data": {
+          "host": "IP address",
+          "port": "Port"
+        },
+        "description": "New address of the weather station."
+      }
+    },
+    "error": {
+      "cannot_connect": "No valid response from the station. Check address and port."
+    },
+    "abort": {
+      "already_configured": "This station is already configured.",
+      "reconfigure_successful": "The address was changed."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "inside_temperature": {
+        "name": "Inside temperature"
+      },
+      "outside_temperature": {
+        "name": "Outside temperature"
+      },
+      "dew_point": {
+        "name": "Dew point"
+      },
+      "wind_chill": {
+        "name": "Wind chill"
+      },
+      "heat_index": {
+        "name": "Heat index"
+      },
+      "inside_humidity": {
+        "name": "Inside humidity"
+      },
+      "outside_humidity": {
+        "name": "Outside humidity"
+      },
+      "pressure_absolute": {
+        "name": "Pressure absolute"
+      },
+      "pressure_relative": {
+        "name": "Pressure relative"
+      },
+      "wind_direction": {
+        "name": "Wind direction"
+      },
+      "wind_speed": {
+        "name": "Wind speed"
+      },
+      "wind_gust": {
+        "name": "Wind gust"
+      },
+      "rain_rate": {
+        "name": "Rain rate"
+      },
+      "rain_day": {
+        "name": "Rain day"
+      },
+      "rain_week": {
+        "name": "Rain week"
+      },
+      "rain_month": {
+        "name": "Rain month"
+      },
+      "rain_year": {
+        "name": "Rain year"
+      },
+      "rain_total": {
+        "name": "Rain total"
+      },
+      "light": {
+        "name": "Light"
+      },
+      "uv_radiation": {
+        "name": "UV radiation"
+      },
+      "uv_index": {
+        "name": "UV index"
+      }
+    }
+  }
+}
